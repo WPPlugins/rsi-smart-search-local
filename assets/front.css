@@ -1,0 +1,95 @@
+/* RSI Sistemas 2026, GPL-2.0-or-later. */
+.rsiss-widget{--rsiss-accent:#17365d;position:relative;width:100%;max-width:100%;box-sizing:border-box;font-family:inherit;color:#202632}.rsiss-size-small{max-width:420px}.rsiss-size-medium{max-width:560px}.rsiss-size-large{max-width:760px}.rsiss-size-full{max-width:100%}.rsiss-widget *{box-sizing:border-box}.rsiss-form{margin:0}.rsiss-input-row{display:flex;gap:8px;align-items:center;background:#fff;border:1px solid #cbd5e1;border-radius:14px;padding:7px;flex-wrap:nowrap;box-shadow:0 2px 8px #0f172a0d}.rsiss-widget .rsiss-query{flex:1;min-width:0;min-height:52px;border:0!important;background:transparent;padding:13px 16px;box-shadow:none!important;font:inherit;font-size:16px;line-height:1.35;color:#202632}.rsiss-widget .rsiss-query::placeholder{color:#64748b}.rsiss-widget button,.rsiss-similar-button{font:inherit;cursor:pointer;border:1px solid #d5dbe5;border-radius:10px;padding:0 14px;background:#f4f6fa;color:#202632;line-height:1;min-height:52px;height:52px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;vertical-align:middle}.rsiss-widget .rsiss-primary,.rsiss-similar-button{background:var(--rsiss-accent,#17365d);color:white;border-color:transparent;min-width:100px;font-weight:600}.rsiss-widget .rsiss-voice,.rsiss-widget .rsiss-image,.rsiss-widget .rsiss-assistant{min-width:52px;padding:0 12px}.rsiss-widget .rsiss-assistant{font-weight:600}.rsiss-widget button svg{display:block;width:20px;height:20px;flex:none}.rsiss-widget button:focus-visible,.rsiss-widget a:focus-visible{outline:2px solid var(--rsiss-accent);outline-offset:2px}.rsiss-output{background:#fff;border:1px solid #d5dbe5;border-radius:12px;padding:14px;margin-top:8px;box-shadow:0 8px 28px #0f172a14}.rsiss-banner{background:#eef4ff;padding:12px;border-radius:6px;font-weight:600;margin-bottom:8px}.rsiss-filter-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}.rsiss-filter-grid label,.rsiss-guided-choices label{display:flex;flex-direction:column;gap:5px;font-size:13px}.rsiss-filter-grid input,.rsiss-filter-grid select,.rsiss-guided-choices select{max-width:100%;min-width:0;padding:6px;border:1px solid #cbd5e1;border-radius:5px;background:white;color:#202632}.rsiss-filter-grid input[type=checkbox]{align-self:flex-start}.rsiss-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}.rsiss-card{display:flex;gap:12px;padding:12px;border:1px solid #e2e8f0;border-radius:9px;align-items:center;text-decoration:none!important;color:#202632!important;background:white;overflow:hidden;min-width:0}.rsiss-card:hover{border-color:#64748b}.rsiss-card img{width:65px;height:65px;object-fit:contain;flex:none}.rsiss-card>span{min-width:0;display:flex;flex-direction:column;gap:3px;overflow-wrap:anywhere}.rsiss-card small{font-size:11px;color:#64748b}.rsiss-card strong{font-size:14px;line-height:1.3}.rsiss-price{font-weight:700;color:#17365d}.rsiss-excerpt{font-size:12px;color:#475569}.rsiss-pagination{display:flex;gap:10px;justify-content:center;align-items:center;margin-top:12px}.rsiss-status{font-size:13px;color:#475569}.rsiss-history{display:flex;gap:8px;flex-wrap:wrap;padding:8px;background:white;border:1px solid #ddd;border-radius:8px}.rsiss-floating{position:fixed;z-index:9999;bottom:18px;right:18px;width:min(760px,calc(100vw - 36px));max-height:85vh;overflow:auto}.rsiss-similar{margin:12px 0}.rsiss-guided-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:12px 0}.rsiss-widget [hidden],.rsiss-similar [hidden]{display:none!important}.rsiss-recommendations{margin:22px 0}.rsiss-all{display:block;text-align:center;padding:10px}@media(max-width:768px){.rsiss-widget,.rsiss-size-small,.rsiss-size-medium,.rsiss-size-large,.rsiss-size-full{max-width:100%}.rsiss-widget .rsiss-primary{min-width:92px}.rsiss-input-row{gap:6px;padding:5px}.rsiss-widget .rsiss-query{font-size:15px;min-height:48px;padding:11px 14px}.rsiss-widget button,.rsiss-similar-button{min-height:48px;height:48px}}@media(max-width:480px){.rsiss-widget .rsiss-primary{min-width:0;padding:0 12px}.rsiss-widget button,.rsiss-similar-button{padding:0 10px;min-height:44px;height:44px}.rsiss-widget .rsiss-query{min-height:44px;padding:10px 12px;font-size:14px}.rsiss-input-row{gap:4px}.rsiss-card img{width:52px;height:52px}.rsiss-output{padding:8px}}
+
+/* Reset native theme search decorations only inside RSI's own form. */
+.rsiss-widget .rsiss-form::before,.rsiss-widget .rsiss-form::after{content:none!important;display:none!important}
+.rsiss-widget .rsiss-form .rsiss-input-row{min-width:0}
+.rsiss-widget .rsiss-form .rsiss-query{width:0;max-width:100%;margin:0;flex:1 1 0;align-self:stretch;line-height:1.35;box-sizing:border-box}
+.rsiss-widget .rsiss-form .rsiss-input-row>button{flex:0 0 auto;margin:0;position:static;align-self:center;float:none;transform:none;line-height:1}
+.rsiss-widget .rsiss-form .rsiss-primary{clip:auto!important;clip-path:none!important;overflow:visible!important;position:static!important;width:auto!important;height:52px!important;white-space:nowrap;gap:7px;min-width:52px;text-indent:0!important}
+.rsiss-widget .rsiss-form .rsiss-primary svg{display:block;flex:none;margin:0}
+.rsiss-widget .rsiss-form .rsiss-search-label{line-height:1.2}
+.rsiss-widget{container-type:inline-size}
+/* Use the actual container width, including narrow header and sidebar widgets. */
+@container (max-width: 500px){
+ .rsiss-widget .rsiss-form .rsiss-primary{min-width:48px;padding:0 10px}
+ .rsiss-widget .rsiss-form .rsiss-search-label{display:none}
+ .rsiss-widget .rsiss-form .rsiss-input-row>button{min-width:44px;padding:0 9px}
+ .rsiss-widget .rsiss-form .rsiss-query{padding-left:10px;padding-right:6px}
+}
+@container (max-width: 320px){
+ .rsiss-widget .rsiss-form .rsiss-input-row{flex-wrap:wrap}
+ .rsiss-widget .rsiss-form .rsiss-query{flex:1 0 100%;width:100%}
+ .rsiss-widget .rsiss-form .rsiss-primary{margin-left:auto}
+}
+@media (max-width: 768px){.rsiss-widget .rsiss-form .rsiss-primary{height:48px!important}}
+@media (max-width: 480px){.rsiss-widget .rsiss-form .rsiss-primary{height:44px!important}}
+/* Storefront: replace the competing header floats only when the RSI widget is present.
+   The fallback class is applied by front.js for browsers without :has(). */
+@media (min-width: 768px){
+ .rsiss-storefront.woocommerce-active .site-header .col-full:is(.rsiss-header-layout,:has(> .site-branding):has(> .site-search .rsiss-widget)){
+  display:grid;grid-template-columns:minmax(0,1fr) var(--rsiss-header-width,min(65%,760px));column-gap:24px;row-gap:12px;align-items:start;
+ }
+ .rsiss-storefront.woocommerce-active .site-header .col-full:is([data-rsiss-size="small"],:has(> .site-search .rsiss-size-small)){--rsiss-header-width:min(46%,420px)}
+ .rsiss-storefront.woocommerce-active .site-header .col-full:is([data-rsiss-size="medium"],:has(> .site-search .rsiss-size-medium)){--rsiss-header-width:min(55%,560px)}
+ .rsiss-storefront.woocommerce-active .site-header .col-full:is([data-rsiss-size="large"],:has(> .site-search .rsiss-size-large)){--rsiss-header-width:min(65%,760px)}
+ .rsiss-storefront.woocommerce-active .site-header .col-full:is([data-rsiss-size="full"],:has(> .site-search .rsiss-size-full)){--rsiss-header-width:74%}
+ .rsiss-storefront.woocommerce-active .site-header .col-full:is(.rsiss-header-layout,:has(> .site-branding):has(> .site-search .rsiss-widget))::before,
+ .rsiss-storefront.woocommerce-active .site-header .col-full:is(.rsiss-header-layout,:has(> .site-branding):has(> .site-search .rsiss-widget))::after{content:none;display:none}
+ .rsiss-storefront.woocommerce-active .site-header .col-full:is(.rsiss-header-layout,:has(> .site-branding):has(> .site-search .rsiss-widget))> .site-branding,
+ .rsiss-storefront.woocommerce-active .site-header .col-full:is(.rsiss-header-layout,:has(> .site-branding):has(> .site-search .rsiss-widget))> .site-search{width:100%;max-width:100%;min-width:0;float:none;clear:none;margin-left:0;margin-right:0;box-sizing:border-box;grid-row:1}
+ .rsiss-storefront.woocommerce-active .site-header .col-full:is(.rsiss-header-layout,:has(> .site-branding):has(> .site-search .rsiss-widget))> .site-branding{grid-column:1;overflow-wrap:anywhere;align-self:start;margin-bottom:0}
+ .rsiss-storefront.woocommerce-active .site-header .col-full:is(.rsiss-header-layout,:has(> .site-branding):has(> .site-search .rsiss-widget))> .site-search{grid-column:2;margin-bottom:0;display:block}
+ .rsiss-storefront.woocommerce-active .site-header .col-full:is(.rsiss-header-layout,:has(> .site-branding):has(> .site-search .rsiss-widget))> :not(.site-branding):not(.site-search):not(.skip-link){grid-column:1/-1}
+ .rsiss-storefront.woocommerce-active .site-header .col-full:is(.rsiss-header-layout,:has(> .site-branding):has(> .site-search .rsiss-widget))> .secondary-navigation{width:100%;float:none;clear:none;margin:0;grid-row:2}
+ .rsiss-storefront.woocommerce-active .site-header .site-search .rsiss-widget{width:100%;max-width:100%}
+ .rsiss-storefront.woocommerce-active .site-header .site-search .widget_product_search:has(.rsiss-widget){margin:0;width:100%;float:none}
+}
+
+/* Keep the search input as wide as possible in the Storefront header. */
+.rsiss-storefront.woocommerce-active .site-header .site-search .rsiss-widget .rsiss-form .rsiss-search-label{display:none}
+.rsiss-storefront.woocommerce-active .site-header .site-search .rsiss-widget .rsiss-form .rsiss-primary{min-width:52px;padding:0 12px}
+
+/* Header dropdowns: explicit class set by front.js, plus a Storefront fallback.
+   Only search widgets in the header are affected; inline results stay in flow. */
+.rsiss-widget.rsiss-header-dropdown,
+.rsiss-storefront .site-header .site-search .rsiss-widget {
+ position:relative!important;
+ z-index:1000;
+ overflow:visible;
+}
+.rsiss-widget.rsiss-header-dropdown > .rsiss-output,
+.rsiss-widget.rsiss-header-dropdown > .rsiss-history,
+.rsiss-storefront .site-header .site-search .rsiss-widget > .rsiss-output,
+.rsiss-storefront .site-header .site-search .rsiss-widget > .rsiss-history {
+ position:absolute!important;
+ top:calc(100% + 8px)!important;
+ bottom:auto!important;
+ left:0!important;
+ right:0!important;
+ width:100%!important;
+ max-width:100%!important;
+ margin:0!important;
+ z-index:1000!important;
+ max-height:60vh;
+ max-height:60dvh;
+ overflow:auto;
+ overscroll-behavior:contain;
+}
+/* Keep the Storefront search column above its sibling navigation. */
+.rsiss-storefront .site-header .site-search.rsiss-header-search-host,
+.rsiss-storefront .site-header .rsiss-header-layout > .site-search {
+ position:relative;
+ z-index:1000;
+ overflow:visible;
+}
+.rsiss-storefront .site-header .site-search .rsiss-header-widget-host {
+ overflow:visible;
+}
+
+/* Optional privacy controls stay outside the live result flow. */
+.rsiss-widget .rsiss-privacy-toggle{font-size:12px;min-height:26px;height:auto;padding:4px 7px;margin:3px 0;background:transparent;border:0;text-decoration:underline;white-space:normal}
+.rsiss-widget .rsiss-privacy-panel{position:relative;background:#fff;color:#202632;border:1px solid #d5dbe5;border-radius:8px;padding:12px;font-size:13px;box-shadow:0 8px 28px #0f172a14}
+.rsiss-privacy-panel label{display:block;margin:6px 0}
+.rsiss-widget .rsiss-privacy-panel button{font-size:12px;min-height:32px;height:auto;white-space:normal;margin:4px 4px 0 0;padding:8px}
+.rsiss-widget.rsiss-header-dropdown>.rsiss-privacy-panel{position:absolute;top:100%;left:0;right:0;z-index:1001;max-height:60vh;overflow:auto}
